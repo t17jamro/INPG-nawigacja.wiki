@@ -1,1 +1,1 @@
-Welcome to the INPG-nawigacja wiki!
+# Witaj na stronie startowej wiki projektu: INPG Nawigacja!
