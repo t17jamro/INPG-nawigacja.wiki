@@ -58,7 +58,7 @@ serwery, zdjęcia satelitarne lub mapy
    Na potrzeby przetestowania podstawowych algorytmów początkowo wystarcza sama mapa dotycząca małego obszaru
    Algorytmy i bazy danych powinny być sprawdzone przed zaimplementowane szczegółowej oprawy graficznej
 
-1. Bazy Danych
+**1. Bazy Danych**
 
 a) baza adresów:
 
