@@ -1,11 +1,14 @@
 
 # Propozycja początkowego backlogu:
 
-   Na potrzeby przetestowania podstawowych algorytmów początkowo wystarcza sama mapa dotycząca małego obszaru
-   algorytmy i bazy danych powinny być sprawdzone przed zaimplementowaniem szczegółowej oprawy graficznej
+   Na potrzeby przetestowania podstawowych algorytmów początkowo skorzystamy z mapy dotyczącego małego obszaru,
+   algorytmy i bazy danych powinny być sprawdzone w konsoli przed zaimplementowaniem szczegółowej oprawy graficznej
 
 **1. Bazy Danych**
-
+ 
+***
+Zdobycie spisu na podstawie którego możemy utworzyć:
+***
 a) baza adresów:
 
 Propozycja implementacji: każda lokalizacja będzie zawierała 
@@ -32,7 +35,7 @@ opcjonalnie algorytmy sprawdzania poprawności bazy danych:
  - Sprawdzenie, czy każda droga posiada określoną długość
 
 **3. Menu**
-
+ - Logo produktu
  - Podstawowy interfejs graficzny
  - Możliwość wyszukania drogi pomiędzy adresem A i adresem B
 
@@ -49,11 +52,11 @@ opcjonalnie algorytmy sprawdzania poprawności bazy danych:
 Rozszerzenie funkcjonalności:
  - opcja powiększania i zmniejszania widoku
  - wyświetlanie znalezionej trasy
+1. Ikona lokalizacji obecnej
+2. Ikona lokalizacji docelowej
+3. Repetetywna grafika drogi
 
-Następnym celem byłoby zaimplementowanie funkcjonalności takich jak algorytmy do wyszukiwania drogi w przypadku większej skali i możliwość automatycznego uzyskania przez użytkownika wiadomości o jego obecnej lokalizacji
-
-
-
-
-
-
+Następnym celem będzie zaimplementowanie funkcjonalności takich jak:
+ * algorytmy do wyszukiwania drogi w przypadku większej mapy posiadającej większe ilości punktów
+ * możliwość automatycznego tworzenia baz danych na podstawie dostępnych map lub zdjęc satelitarnych
+ * możliwość automatycznego uzyskania przez użytkownika wiadomości o jego obecnej lokalizacji
