@@ -6,9 +6,8 @@
 
 **1. Bazy Danych**
  
-***
-Zdobycie spisu na podstawie którego możemy utworzyć:
-***
+Zdobycie spisu na podstawie którego utworzymy:
+
 a) baze adresów:
 
 Propozycja implementacji: każda lokalizacja będzie zawierała 
@@ -56,7 +55,9 @@ Rozszerzenie funkcjonalności:
 2. Ikona lokalizacji docelowej
 3. Repetetywna grafika drogi
 
+***
 Następnym celem będzie zaimplementowanie funkcjonalności takich jak:
  * algorytmy do wyszukiwania drogi w przypadku większej mapy posiadającej większe ilości punktów
  * możliwość automatycznego tworzenia lub aktualizacji baz danych na podstawie dostępnych map lub zdjęc satelitarnych
  * możliwość automatycznego uzyskania przez użytkownika wiadomości o jego obecnej lokalizacji
+***
