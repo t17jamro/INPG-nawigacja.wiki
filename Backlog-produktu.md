@@ -1,9 +1,9 @@
 
 # Propozycja początkowego backlogu:
-
+***
    Na potrzeby przetestowania podstawowych algorytmów początkowo skorzystamy z mapy dotyczącego małego obszaru,
    algorytmy i bazy danych powinny być sprawdzone w konsoli przed zaimplementowaniem szczegółowej oprawy graficznej
-
+***
 **1. Bazy Danych**
  
 Zdobycie spisu na podstawie którego utworzymy:
