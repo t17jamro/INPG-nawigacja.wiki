@@ -53,7 +53,7 @@ w celu optymali programu (np skala mapy na kraju nie musi badać wszystkich punk
 -Problemy techniczne np
 serwery, zdjęcia satelitarne lub mapy
 
- **Propozycja początkowego backlogu:**
+# Propozycja początkowego backlogu:
 
    Na potrzeby przetestowania podstawowych algorytmów początkowo wystarcza sama mapa dotycząca małego obszaru
    Algorytmy i bazy danych powinny być sprawdzone przed zaimplementowane szczegółowej oprawy graficznej
@@ -75,7 +75,7 @@ Propozycja implementacji: każda droga będzie zawierała informacje o:
 * odległość pomiędzy punktem początkowym a końcowym
 * (opcjonalnie) identyfikator czy droga jest w całości prosta - w takim przypadku odległość obliczy się automatycznie za pomocą współrzędnych punktów początkowych i końcowych
 
-2. Algorytmy:
+**2. Algorytmy:**
 
  wyszukiwania trasy:
  - Algorytm znalezienia drogi pomiędzy dwoma adresami
@@ -84,14 +84,14 @@ Propozycja implementacji: każda droga będzie zawierała informacje o:
 opcjonalnie algorytmy sprawdzania poprawności bazy danych:
  - Sprawdzenie, czy nie ma przypadku w którym adres nie posiada żadnej drogi do niego prowadzącego
  - Sprawdzenie, czy każda droga posiada określoną długość
-3. Menu
+**3. Menu**
  - Podstawowy interfejs graficzny
  - Możliwość wyszukania drogi pomiędzy adresem A i adresem B
 
  Propozycje innych opcji:
 * Funkcje do dodawania adresów i dróg
 * Sprawdzenie poprawności obecnej bazy danych
-4. Mapa
+**4. Mapa**
  Podstawowa funkcjonalność:
  - wyświetlenie mapy
  - proste przewijanie mapy (np. strzałkami)
@@ -100,7 +100,7 @@ Rozszerzenie funkcjonalności:
  - opcja powiększania i zmniejszania widoku
  - wyświetlanie znalezionej trasy
 
-Następnym celem byłoby zainmplementowanie funkcjonalności takich jak algorytmy do wyszukiwania drogi w przypadku większej skali i możliwość automatycznego uzyskania przez użytkownika wiadomości o jego obecnej lokalizacji
+Następnym celem byłoby zaimplementowanie funkcjonalności takich jak algorytmy do wyszukiwania drogi w przypadku większej skali i możliwość automatycznego uzyskania przez użytkownika wiadomości o jego obecnej lokalizacji
 
 
 
