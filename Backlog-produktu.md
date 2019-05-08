@@ -9,7 +9,7 @@
 ***
 Zdobycie spisu na podstawie którego możemy utworzyć:
 ***
-a) baza adresów:
+a) baze adresów:
 
 Propozycja implementacji: każda lokalizacja będzie zawierała 
 * współrzędne położenia na naszej mapie
@@ -17,7 +17,7 @@ Propozycja implementacji: każda lokalizacja będzie zawierała
 * informacje o sąsiednich adresach, to znaczy zbiór lokacji które sąsiadują do naszego adresu
 * nazwę po której użytkownik będzie mógł skorzystać
  
-b) baza dostępnych dróg
+b) baze dostępnych dróg
 
 Propozycja implementacji: każda droga będzie zawierała informacje o:
 * adresie punktu początkowego i końcowego
@@ -58,5 +58,5 @@ Rozszerzenie funkcjonalności:
 
 Następnym celem będzie zaimplementowanie funkcjonalności takich jak:
  * algorytmy do wyszukiwania drogi w przypadku większej mapy posiadającej większe ilości punktów
- * możliwość automatycznego tworzenia baz danych na podstawie dostępnych map lub zdjęc satelitarnych
+ * możliwość automatycznego tworzenia lub aktualizacji baz danych na podstawie dostępnych map lub zdjęc satelitarnych
  * możliwość automatycznego uzyskania przez użytkownika wiadomości o jego obecnej lokalizacji
